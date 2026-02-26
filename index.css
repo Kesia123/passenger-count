@@ -1,0 +1,44 @@
+body {
+    background-image: url("https://img.freepik.com/premium-photo/lofi-beautiful-japanese-japan-village-city-with-railway-station-train-wagon-shop-town-with-snowy_598925-8374.jpg?semt=ais_user_personalization&w=740&q=80");
+    background-size: cover;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: boald;
+    text-align: center;
+    height:100vh
+}
+
+h1 {
+    margin-top: 140px;
+    margin-bottom: 10px;
+    color:peru
+}
+
+h2 {
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color:peru
+}
+p {
+    color:peru
+}
+
+button {
+    border: purple;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: black;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 50px;
+}
+
+#increment-btn {
+    background: palegoldenrod;
+}
+
+#save-btn {
+    background: palegreen;
+}
+
